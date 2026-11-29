@@ -1,0 +1,29 @@
+# Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance
+
+Source: doi:10.6084/m9.figshare.12480314 (CC-BY-4.0). Authors as listed by the source: Mayuko Matsumoto, Takeshi Sakurada, Shin-ichiroh Yamamoto.
+References: https://doi.org/10.1371/journal.pone.0238235
+
+Prefrontal fNIRS (Hitachi ETG-7100, 3x5 holder at Fpz) during a cognitive-motor dual task in 24 healthy adults; block-averaged z-score time courses per participant, channel and session pair.
+
+This BIDS-NIRS conversion holds 48 recording(s) from 24 participant label(s). Dataset type: derivative.
+
+## What the data are
+- Two recordings per participant: run-1 = mean profile over sessions 1-2, run-2 = mean profile over sessions 7-8 (scans.tsv column upstream_sessions_averaged).
+- 350 frames per profile at 10 Hz (35 s). Channels 1-15 as numbered in the paper's Table 1; HbO and HbR as z scores (dimensionless).
+- Each session had seven 15-s rest/task block pairs (paper, Procedure).
+
+## What was changed in conversion
+- MATLAB arrays converted to SNIRF; values unchanged.
+
+## Not stated by the source (left n/a, NaN or nominal)
+- Where the task onset falls within the 35-s profile (no events written).
+- Optode positions per channel (NaN; the paper gives channel localisation probabilities, Table 1, not coordinates).
+- Source/detector identity of each channel: nominal S<k>_D<k> pairs, one per recording channel.
+
+## Reading the files
+The SNIRF files open with mne.io.read_raw_snirf as hbo/hbr channels (values are z scores, not concentrations).
+
+## Ethics
+Ethics statement, verbatim from oa_publisher_html:10.1371/journal.pone.0238235:
+
+> This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board at Jichi Medical University.

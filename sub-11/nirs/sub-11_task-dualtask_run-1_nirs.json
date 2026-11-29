@@ -1,0 +1,14 @@
+{
+  "TaskName": "dualtask",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 30,
+  "NIRSSourceOptodeCount": 15,
+  "NIRSDetectorOptodeCount": 15,
+  "PowerLineFrequency": "n/a",
+  "RecordingType": "epoched",
+  "RecordingDuration": 34.9,
+  "Manufacturer": "Hitachi",
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": "n/a",
+  "EpochLength": 34.9
+}
