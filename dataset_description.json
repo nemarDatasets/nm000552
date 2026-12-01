@@ -1,7 +1,7 @@
 {
   "Name": "Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -12,7 +12,7 @@
   "SourceDatasets": [
     {
       "URL": "https://doi.org/10.6084/m9.figshare.12480314",
-      "DOI": "doi:10.6084/m9.figshare.12480314"
+      "DOI": "10.6084/m9.figshare.12480314"
     }
   ],
   "ReferencesAndLinks": [
@@ -30,5 +30,6 @@
   ],
   "EthicsApprovals": [
     "This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board at Jichi Medical University."
-  ]
+  ],
+  "HowToAcknowledge": "Please cite Mayuko Matsumoto, Takeshi Sakurada, Shin-ichiroh Yamamoto. \"Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance\". https://doi.org/10.6084/m9.figshare.12480314, and this NEMAR deposit."
 }
