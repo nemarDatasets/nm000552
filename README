@@ -32,11 +32,11 @@ Ethics statement, verbatim from oa_publisher_html:10.1371/journal.pone.0238235:
 
 Mayuko Matsumoto, Takeshi Sakurada, Shin-ichiroh Yamamoto. "Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance". https://doi.org/10.6084/m9.figshare.12480314. This deposit is a signal-identical BIDS conversion of that release.
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
 - Ethics approvals recorded in dataset_description.json: This study was conducted in accordance with the Declaration of Helsinki and approved by the Institutional Review Board at Jichi Medical University..
 
 ## At a glance
 
-- 24 participant(s); 48 SNIRF recording(s); task(s): dualtask; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is signal-identical; details in Conversion below).
+- 24 participant(s); 48 SNIRF recording(s); task(s): dualtask; device (sidecar): Hitachi; sampling 10.0 Hz (conversion is signal-identical).

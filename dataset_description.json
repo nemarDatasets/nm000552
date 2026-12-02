@@ -1,7 +1,7 @@
 {
   "Name": "Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance",
   "BIDSVersion": "1.10.0",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
