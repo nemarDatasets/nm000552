@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "ExperimentalData (Matsumoto et al., fNIRS study)",
-  "description": "Block-averaged prefrontal fNIRS z-score profiles (oxy- and deoxy-hemoglobin) recorded with a Hitachi ETG-7100 over a 3x5 holder at Fpz in 24 healthy adults performing a cognitive-motor dual task. Data are provided as SNIRF files with one recording per participant for the mean of sessions 1-2 and one for the mean of sessions 7-8, 15 channels each after multi-distance ICA. The dataset supports study of bilateral prefrontal activity related to working memory and individual sensory modality dominance.",
-  "methods_description": "Prefrontal fNIRS was acquired with a Hitachi ETG-7100 (3x5 holder at Fpz) at 10 Hz. Each session had seven 15-s rest/task block pairs. Signals were processed with multi-distance ICA, z-scored, and averaged across task blocks and session pairs, then converted unchanged to SNIRF.",
+  "description": "A BIDS-NIRS conversion of prefrontal fNIRS recordings from 24 healthy adults performing a cognitive-motor dual task. It provides block-averaged z-score time courses of oxy- and deoxy-hemoglobin per participant, channel, and session pair (sessions 1-2 and 7-8), after multi-distance ICA. The data support investigation of bilateral prefrontal activity patterns linked to working memory and individual sensory modality dominance.",
+  "methods_description": "Prefrontal fNIRS was recorded with a Hitachi ETG-7100 using a 3x5 holder positioned at Fpz during a dual task. Each session had seven 15-s rest/task block pairs. Signals were processed with multi-distance ICA, leaving 15 channels, and block-averaged into z-score profiles of 350 frames at 10 Hz. These were converted to one SNIRF file per participant and session pair.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -18,13 +18,15 @@
       "term": "fNIRS"
     },
     {
-      "term": "prefrontal cortex"
-    },
-    {
       "term": "Memory, Short-Term",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
       "term": "dual task"
@@ -68,9 +70,10 @@
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3f1d43a67b63221046b55077b4dbb098f1092223c986d1e9e9749063339c0efb"
+  "source_hash": "2e5e32672c47093988a3efb36f7940f2347b9c4732d8498130faf95ae0bd33b0"
 }
