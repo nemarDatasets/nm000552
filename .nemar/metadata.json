@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance",
-  "description": "Block-averaged prefrontal fNIRS data (oxy- and deoxy-hemoglobin z-score time courses) recorded from 24 healthy adults during a cognitive-motor dual task. The recordings were made with a Hitachi ETG-7100 using a 3x5 optode holder at Fpz, and the study examines bilateral prefrontal activity patterns related to working memory and individual sensory modality dominance. This BIDS-NIRS derivative stores the profiles as SNIRF files, one per participant and session pair (sessions 1-2 and sessions 7-8).",
+  "title": "ExperimentalData (Matsumoto et al., fNIRS study)",
+  "description": "Data from: Distinct bilateral prefrontal activity patterns associated with the qualitative aspect of working memory characterized by individual sensory modality dominance. Block-averaged prefrontal fNIRS z-score profiles (HbO and HbR across 15 retained channels, 10 Hz) from 24 healthy adults during a cognitive-motor dual task (48 SNIRF recordings across sessions 1-2 and 7-8; SearchingCost.mat omitted).",
   "methods_description": "Prefrontal fNIRS was recorded with a Hitachi ETG-7100 using a 3x5 holder placed at Fpz, sampled at 10 Hz. Each session contained seven 15-s rest/task block pairs. Signals were processed with multi-distance ICA, leaving 15 channels. Z-score profiles of HbO and HbR (350 frames, 35 s) were averaged across task blocks for sessions 1-2 and sessions 7-8.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -37,7 +37,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.6084/m9.figshare.12480314",
+      "identifier": "10.6084/m9.figshare.12480314.v1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     },

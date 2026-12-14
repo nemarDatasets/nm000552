@@ -1,3 +1,7 @@
+1.0.3 2026-12-14
+  - Set dataset_description.json Name and catalog title to the pinned Figshare v1 record title "ExperimentalData (Matsumoto et al., fNIRS study)" and pinned SourceDatasets to doi:10.6084/m9.figshare.12480314.v1.
+  - Kept the descriptive study title in README and citations, explained omitted SearchingCost.mat and un-averaged/excluded signals in README conversion notes, and added .gitattributes and LICENSE (CC-BY-4.0).
+
 1.0.2 2026-12-12
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.
